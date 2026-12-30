@@ -1,0 +1,6 @@
+354a807a71bcff8b8f3a446a1b64077793ca6221 apps/tug/contract
+c0b7cbccb9185aa30e1286af11ac93f43977690a apps/tug/stellar
+1597afba6af76d62395892b6ec7b5c29a23f9b22 contracts/engine
+c4077c580474949e23e628b622c8ea48ec5dde65 contracts/stellar
+1168848a7ac0b4b8fc93761e5c0e2e092b6fb955 engine
+bbe61108c6cc679e745a6683cfe1249c147ecb87 stellar
